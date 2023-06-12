@@ -51,11 +51,3 @@ Hello！这是一张关于processing的实践案例，欢迎来这里寻找视�
 | 15 | Unfolding Maps |  |
 | ... | ... | ... |
 
-## 补充
-
-### 参考网址
-
- [1]: https://processing.org/
- [2]: https://github.com/atduskgreg/opencv-processing/
- [3]: http://www.flong.com/archive/index.html
-
